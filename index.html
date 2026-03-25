@@ -1,0 +1,1548 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Golden Touch | جولدن تاتش — تشطيبات وديكورات فاخرة</title>
+    <meta name="description" content="شركة مقاولات متكاملة في مصر. تصميم، تنفيذ، تشطيب، إشراف هندسي. جودة تسليم مضمونة وتقسيط مريح.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --gold: #C9A84C;
+            --gold-light: #E8D48B;
+            --gold-dark: #A07C1C;
+            --black: #0A0A0A;
+            --dark: #141414;
+            --dark-card: #1A1A1A;
+            --dark-border: #2A2A2A;
+            --white: #F5F5F5;
+            --gray: #999;
+            --green-whatsapp: #25D366;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Cairo', 'Tajawal', sans-serif;
+            background: var(--black);
+            color: var(--white);
+            direction: rtl;
+            line-height: 1.7;
+            overflow-x: hidden;
+        }
+
+        /* ========== NAVBAR ========== */
+        .navbar {
+            position: fixed;
+            top: 0;
+            right: 0;
+            left: 0;
+            z-index: 1000;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: rgba(10, 10, 10, 0.9);
+            backdrop-filter: blur(20px);
+            border-bottom: 1px solid var(--dark-border);
+            transition: all 0.3s;
+        }
+
+        .navbar.scrolled {
+            padding: 0.6rem 2rem;
+            background: rgba(10, 10, 10, 0.97);
+        }
+
+        .nav-logo {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            text-decoration: none;
+        }
+
+        .nav-logo-icon {
+            width: 45px;
+            height: 45px;
+            background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            font-weight: 900;
+            color: var(--black);
+        }
+
+        .nav-logo-text {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: var(--gold);
+            letter-spacing: 1px;
+        }
+
+        .nav-logo-sub {
+            font-size: 0.65rem;
+            color: var(--gray);
+            letter-spacing: 2px;
+            display: block;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+            align-items: center;
+        }
+
+        .nav-links a {
+            color: var(--white);
+            text-decoration: none;
+            font-size: 0.9rem;
+            font-weight: 600;
+            transition: color 0.3s;
+            position: relative;
+        }
+
+        .nav-links a:hover {
+            color: var(--gold);
+        }
+
+        .nav-cta {
+            background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+            color: var(--black) !important;
+            padding: 0.6rem 1.5rem;
+            border-radius: 50px;
+            font-weight: 700 !important;
+            transition: transform 0.3s, box-shadow 0.3s !important;
+        }
+
+        .nav-cta:hover {
+            transform: scale(1.05);
+            box-shadow: 0 4px 25px rgba(201, 168, 76, 0.4);
+            color: var(--black) !important;
+        }
+
+        .hamburger {
+            display: none;
+            flex-direction: column;
+            gap: 5px;
+            cursor: pointer;
+            padding: 5px;
+        }
+
+        .hamburger span {
+            width: 28px;
+            height: 2px;
+            background: var(--gold);
+            transition: all 0.3s;
+        }
+
+        /* ========== HERO ========== */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 8rem 2rem 4rem;
+            position: relative;
+            background:
+                radial-gradient(ellipse at 30% 20%, rgba(201, 168, 76, 0.08) 0%, transparent 50%),
+                radial-gradient(ellipse at 70% 80%, rgba(201, 168, 76, 0.05) 0%, transparent 50%),
+                var(--black);
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M 10 0 L 0 0 0 10" fill="none" stroke="rgba(201,168,76,0.03)" stroke-width="0.5"/></pattern></defs><rect width="100" height="100" fill="url(%23grid)"/></svg>');
+            pointer-events: none;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            max-width: 800px;
+        }
+
+        .hero-badge {
+            display: inline-block;
+            background: rgba(201, 168, 76, 0.1);
+            border: 1px solid rgba(201, 168, 76, 0.3);
+            color: var(--gold);
+            padding: 0.4rem 1.5rem;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 1.5rem;
+            animation: fadeInDown 0.8s ease;
+        }
+
+        .hero h1 {
+            font-size: clamp(2.2rem, 5vw, 3.8rem);
+            font-weight: 900;
+            line-height: 1.3;
+            margin-bottom: 1.5rem;
+            animation: fadeInUp 0.8s ease 0.2s both;
+        }
+
+        .hero h1 .gold {
+            color: var(--gold);
+            position: relative;
+        }
+
+        .hero p {
+            font-size: 1.15rem;
+            color: var(--gray);
+            max-width: 600px;
+            margin: 0 auto 2.5rem;
+            line-height: 1.9;
+            animation: fadeInUp 0.8s ease 0.4s both;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+            animation: fadeInUp 0.8s ease 0.6s both;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+            color: var(--black);
+            padding: 1rem 2.5rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1.05rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            transition: all 0.3s;
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 30px rgba(201, 168, 76, 0.4);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: var(--white);
+            padding: 1rem 2.5rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1.05rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            border: 2px solid var(--dark-border);
+            transition: all 0.3s;
+        }
+
+        .btn-secondary:hover {
+            border-color: var(--gold);
+            color: var(--gold);
+        }
+
+        .hero-stats {
+            display: flex;
+            justify-content: center;
+            gap: 3rem;
+            margin-top: 4rem;
+            padding-top: 3rem;
+            border-top: 1px solid var(--dark-border);
+            animation: fadeInUp 0.8s ease 0.8s both;
+        }
+
+        .stat {
+            text-align: center;
+        }
+
+        .stat-number {
+            font-size: 2rem;
+            font-weight: 900;
+            color: var(--gold);
+        }
+
+        .stat-label {
+            font-size: 0.8rem;
+            color: var(--gray);
+            margin-top: 0.25rem;
+        }
+
+        /* ========== SECTIONS ========== */
+        section {
+            padding: 6rem 2rem;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+
+        .section-tag {
+            color: var(--gold);
+            font-size: 0.85rem;
+            font-weight: 700;
+            letter-spacing: 2px;
+            margin-bottom: 0.75rem;
+            display: block;
+        }
+
+        .section-title {
+            font-size: clamp(1.8rem, 3.5vw, 2.8rem);
+            font-weight: 900;
+            margin-bottom: 1rem;
+        }
+
+        .section-desc {
+            color: var(--gray);
+            max-width: 600px;
+            margin: 0 auto;
+            font-size: 1rem;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        /* ========== SERVICES ========== */
+        .services {
+            background: var(--dark);
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .service-card {
+            background: var(--dark-card);
+            border: 1px solid var(--dark-border);
+            border-radius: 16px;
+            padding: 2rem;
+            transition: all 0.3s;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .service-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 80px;
+            height: 80px;
+            background: radial-gradient(circle, rgba(201, 168, 76, 0.1), transparent);
+            border-radius: 0 16px 0 80px;
+        }
+
+        .service-card:hover {
+            border-color: var(--gold);
+            transform: translateY(-4px);
+            box-shadow: 0 8px 30px rgba(201, 168, 76, 0.1);
+        }
+
+        .service-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .service-card h3 {
+            font-size: 1.2rem;
+            font-weight: 700;
+            margin-bottom: 0.75rem;
+            color: var(--gold);
+        }
+
+        .service-card p {
+            color: var(--gray);
+            font-size: 0.9rem;
+            line-height: 1.8;
+        }
+
+        /* ========== WHY US (FEATURES) ========== */
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+
+        .feature {
+            text-align: center;
+            padding: 2rem 1.5rem;
+        }
+
+        .feature-icon {
+            width: 70px;
+            height: 70px;
+            background: rgba(201, 168, 76, 0.1);
+            border: 1px solid rgba(201, 168, 76, 0.2);
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1.25rem;
+            font-size: 1.8rem;
+        }
+
+        .feature h3 {
+            font-size: 1.1rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+        }
+
+        .feature p {
+            color: var(--gray);
+            font-size: 0.85rem;
+        }
+
+        /* ========== BEFORE/AFTER GALLERY ========== */
+        .gallery {
+            background: var(--dark);
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .gallery-item {
+            position: relative;
+            border-radius: 16px;
+            overflow: hidden;
+            aspect-ratio: 16/10;
+            background: var(--dark-card);
+            border: 1px solid var(--dark-border);
+            display: flex;
+        }
+
+        .gallery-half {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem;
+            position: relative;
+        }
+
+        .gallery-half.before {
+            background: rgba(255, 255, 255, 0.03);
+        }
+
+        .gallery-half.after {
+            background: rgba(201, 168, 76, 0.05);
+        }
+
+        .gallery-label {
+            position: absolute;
+            top: 1rem;
+            font-size: 0.75rem;
+            font-weight: 700;
+            padding: 0.25rem 1rem;
+            border-radius: 50px;
+        }
+
+        .gallery-label.before-label {
+            background: rgba(255, 255, 255, 0.1);
+            color: var(--gray);
+            right: 1rem;
+        }
+
+        .gallery-label.after-label {
+            background: rgba(201, 168, 76, 0.2);
+            color: var(--gold);
+            left: 1rem;
+        }
+
+        .gallery-placeholder {
+            font-size: 3rem;
+            opacity: 0.3;
+        }
+
+        .gallery-text {
+            margin-top: 0.5rem;
+            font-size: 0.8rem;
+            color: var(--gray);
+        }
+
+        .gallery-divider {
+            width: 2px;
+            background: var(--gold);
+            position: relative;
+        }
+
+        .gallery-divider::after {
+            content: '⟷';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background: var(--gold);
+            color: var(--black);
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.7rem;
+        }
+
+        /* ========== OFFERS BANNER ========== */
+        .offer-banner {
+            background: linear-gradient(135deg, var(--gold-dark), var(--gold));
+            padding: 4rem 2rem;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .offer-banner::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -20%;
+            width: 60%;
+            height: 200%;
+            background: rgba(255, 255, 255, 0.05);
+            transform: rotate(15deg);
+        }
+
+        .offer-banner h2 {
+            color: var(--black);
+            font-size: clamp(1.5rem, 3vw, 2.5rem);
+            font-weight: 900;
+            margin-bottom: 1rem;
+            position: relative;
+        }
+
+        .offer-banner p {
+            color: rgba(0, 0, 0, 0.7);
+            font-size: 1.1rem;
+            margin-bottom: 2rem;
+            position: relative;
+        }
+
+        .offer-banner .btn-dark {
+            background: var(--black);
+            color: var(--gold);
+            padding: 1rem 2.5rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1.05rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            transition: all 0.3s;
+            position: relative;
+        }
+
+        .offer-banner .btn-dark:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+        }
+
+        /* ========== BOOKING FORM ========== */
+        .booking {
+            background: var(--dark);
+        }
+
+        .booking-wrapper {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: start;
+        }
+
+        .booking-info h2 {
+            font-size: 2rem;
+            font-weight: 900;
+            margin-bottom: 1rem;
+        }
+
+        .booking-info h2 .gold {
+            color: var(--gold);
+        }
+
+        .booking-info > p {
+            color: var(--gray);
+            margin-bottom: 2rem;
+            line-height: 1.9;
+        }
+
+        .booking-perks {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .booking-perks li {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            font-size: 0.95rem;
+        }
+
+        .booking-perks li .check {
+            width: 28px;
+            height: 28px;
+            background: rgba(201, 168, 76, 0.15);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--gold);
+            font-size: 0.8rem;
+            flex-shrink: 0;
+        }
+
+        .booking-form-card {
+            background: var(--dark-card);
+            border: 1px solid var(--dark-border);
+            border-radius: 20px;
+            padding: 2.5rem;
+        }
+
+        .booking-form-card h3 {
+            font-size: 1.3rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+            text-align: center;
+        }
+
+        .booking-form-card .form-sub {
+            color: var(--gray);
+            font-size: 0.85rem;
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .form-group {
+            margin-bottom: 1.25rem;
+        }
+
+        .form-group label {
+            display: block;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+            color: var(--white);
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 0.85rem 1rem;
+            background: var(--dark);
+            border: 1px solid var(--dark-border);
+            border-radius: 12px;
+            color: var(--white);
+            font-family: 'Cairo', sans-serif;
+            font-size: 0.9rem;
+            transition: border-color 0.3s;
+            direction: rtl;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--gold);
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 100px;
+        }
+
+        .form-group select {
+            appearance: none;
+            cursor: pointer;
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+        }
+
+        .submit-btn {
+            width: 100%;
+            background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+            color: var(--black);
+            padding: 1rem;
+            border: none;
+            border-radius: 12px;
+            font-family: 'Cairo', sans-serif;
+            font-size: 1.05rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.3s;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            margin-top: 0.5rem;
+        }
+
+        .submit-btn:hover {
+            box-shadow: 0 8px 30px rgba(201, 168, 76, 0.4);
+            transform: translateY(-2px);
+        }
+
+        /* ========== TESTIMONIALS ========== */
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .testimonial-card {
+            background: var(--dark-card);
+            border: 1px solid var(--dark-border);
+            border-radius: 16px;
+            padding: 2rem;
+        }
+
+        .testimonial-stars {
+            color: var(--gold);
+            font-size: 1rem;
+            margin-bottom: 1rem;
+        }
+
+        .testimonial-card p {
+            color: var(--gray);
+            font-size: 0.95rem;
+            line-height: 1.8;
+            margin-bottom: 1.25rem;
+        }
+
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        .testimonial-avatar {
+            width: 40px;
+            height: 40px;
+            background: rgba(201, 168, 76, 0.15);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--gold);
+            font-weight: 700;
+        }
+
+        .testimonial-name {
+            font-weight: 700;
+            font-size: 0.9rem;
+        }
+
+        .testimonial-loc {
+            font-size: 0.75rem;
+            color: var(--gray);
+        }
+
+        /* ========== CONTACT / FOOTER ========== */
+        .contact {
+            background: var(--dark);
+            padding-bottom: 2rem;
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 4rem;
+        }
+
+        .contact-item {
+            text-align: center;
+            padding: 2rem;
+            background: var(--dark-card);
+            border: 1px solid var(--dark-border);
+            border-radius: 16px;
+            transition: all 0.3s;
+        }
+
+        .contact-item:hover {
+            border-color: var(--gold);
+        }
+
+        .contact-item a {
+            color: var(--white);
+            text-decoration: none;
+        }
+
+        .contact-icon {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        .contact-item h3 {
+            font-size: 1rem;
+            font-weight: 700;
+            margin-bottom: 0.25rem;
+        }
+
+        .contact-item p {
+            color: var(--gray);
+            font-size: 0.85rem;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 2rem;
+            border-top: 1px solid var(--dark-border);
+            color: var(--gray);
+            font-size: 0.8rem;
+        }
+
+        .footer .gold {
+            color: var(--gold);
+        }
+
+        /* ========== FLOATING WHATSAPP ========== */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 2rem;
+            left: 2rem;
+            z-index: 999;
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            animation: bounce 2s infinite;
+        }
+
+        .whatsapp-btn {
+            width: 60px;
+            height: 60px;
+            background: var(--green-whatsapp);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            box-shadow: 0 4px 20px rgba(37, 211, 102, 0.4);
+            transition: transform 0.3s;
+        }
+
+        .whatsapp-btn:hover {
+            transform: scale(1.1);
+        }
+
+        .whatsapp-btn svg {
+            width: 32px;
+            height: 32px;
+            fill: white;
+        }
+
+        .whatsapp-tooltip {
+            background: var(--dark-card);
+            border: 1px solid var(--dark-border);
+            padding: 0.5rem 1rem;
+            border-radius: 10px;
+            font-size: 0.8rem;
+            color: var(--white);
+            white-space: nowrap;
+        }
+
+        /* ========== MOBILE NAV ========== */
+        .mobile-menu {
+            display: none;
+            position: fixed;
+            top: 0;
+            right: 0;
+            left: 0;
+            bottom: 0;
+            background: rgba(10, 10, 10, 0.98);
+            z-index: 999;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 2rem;
+        }
+
+        .mobile-menu.active {
+            display: flex;
+        }
+
+        .mobile-menu a {
+            color: var(--white);
+            text-decoration: none;
+            font-size: 1.3rem;
+            font-weight: 700;
+        }
+
+        .mobile-menu .close-menu {
+            position: absolute;
+            top: 1.5rem;
+            left: 1.5rem;
+            font-size: 2rem;
+            color: var(--gold);
+            cursor: pointer;
+            background: none;
+            border: none;
+        }
+
+        /* ========== SUCCESS MODAL ========== */
+        .modal-overlay {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 0, 0, 0.8);
+            z-index: 2000;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .modal-overlay.active {
+            display: flex;
+        }
+
+        .modal {
+            background: var(--dark-card);
+            border: 1px solid var(--gold);
+            border-radius: 20px;
+            padding: 3rem;
+            text-align: center;
+            max-width: 400px;
+            margin: 1rem;
+        }
+
+        .modal-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .modal h3 {
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+            color: var(--gold);
+        }
+
+        .modal p {
+            color: var(--gray);
+            margin-bottom: 1.5rem;
+        }
+
+        /* ========== ANIMATIONS ========== */
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes fadeInDown {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-8px); }
+        }
+
+        .animate-on-scroll {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.6s ease;
+        }
+
+        .animate-on-scroll.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* ========== RESPONSIVE ========== */
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+
+            .hamburger {
+                display: flex;
+            }
+
+            .hero-stats {
+                gap: 1.5rem;
+            }
+
+            .stat-number {
+                font-size: 1.5rem;
+            }
+
+            .booking-wrapper {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+
+            .form-row {
+                grid-template-columns: 1fr;
+            }
+
+            .gallery-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .whatsapp-tooltip {
+                display: none;
+            }
+
+            section {
+                padding: 4rem 1.25rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<!-- ========== NAVBAR ========== -->
+<nav class="navbar" id="navbar">
+    <a href="#" class="nav-logo">
+        <div class="nav-logo-icon">GT</div>
+        <div>
+            <span class="nav-logo-text">GOLDEN TOUCH</span>
+            <span class="nav-logo-sub">FINISHING & DECORATIONS</span>
+        </div>
+    </a>
+    <ul class="nav-links">
+        <li><a href="#services">خدماتنا</a></li>
+        <li><a href="#gallery">أعمالنا</a></li>
+        <li><a href="#why-us">ليه نختارنا</a></li>
+        <li><a href="#reviews">آراء العملاء</a></li>
+        <li><a href="#contact">تواصل معنا</a></li>
+        <li><a href="#booking" class="nav-cta">احجز استشارة مجانية</a></li>
+    </ul>
+    <div class="hamburger" onclick="toggleMenu()">
+        <span></span><span></span><span></span>
+    </div>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobileMenu">
+    <button class="close-menu" onclick="toggleMenu()">✕</button>
+    <a href="#services" onclick="toggleMenu()">خدماتنا</a>
+    <a href="#gallery" onclick="toggleMenu()">أعمالنا</a>
+    <a href="#why-us" onclick="toggleMenu()">ليه نختارنا</a>
+    <a href="#reviews" onclick="toggleMenu()">آراء العملاء</a>
+    <a href="#contact" onclick="toggleMenu()">تواصل معنا</a>
+    <a href="#booking" class="btn-primary" onclick="toggleMenu()">احجز استشارة مجانية</a>
+</div>
+
+<!-- ========== HERO ========== -->
+<section class="hero" id="hero">
+    <div class="hero-content">
+        <div class="hero-badge">شركة مقاولات متكاملة في مصر</div>
+        <h1>
+            لمسة واحدة تغيّر كل حاجة<br>
+            <span class="gold">Golden Touch</span>
+        </h1>
+        <p>
+            تصميم، تنفيذ، تشطيب فاخر وإشراف هندسي بمعايير دقيقة.
+            بنحوّل بيتك لحاجة تفتخر بيها — من أول لبنة لآخر لمسة.
+        </p>
+        <div class="hero-buttons">
+            <a href="#booking" class="btn-primary">
+                احجز معاينة مجانية
+                <span>←</span>
+            </a>
+            <a href="https://wa.me/201034959313?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%20%D8%A7%D9%84%D8%AA%D8%B4%D8%B7%D9%8A%D8%A8" target="_blank" class="btn-secondary">
+                <span>💬</span>
+                كلمنا واتساب
+            </a>
+        </div>
+        <div class="hero-stats">
+            <div class="stat">
+                <div class="stat-number">+35</div>
+                <div class="stat-label">مشروع مكتمل</div>
+            </div>
+            <div class="stat">
+                <div class="stat-number">%100</div>
+                <div class="stat-label">معاينة مجانية</div>
+            </div>
+            <div class="stat">
+                <div class="stat-number">تقسيط</div>
+                <div class="stat-label">أنظمة سداد مرنة</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ========== SERVICES ========== -->
+<section class="services" id="services">
+    <div class="container">
+        <div class="section-header animate-on-scroll">
+            <span class="section-tag">خدماتنا</span>
+            <h2 class="section-title">حلول متكاملة من التصميم للتسليم</h2>
+            <p class="section-desc">كل اللي محتاجه لمشروعك في مكان واحد — بجودة عالية والتزام بالمواعيد</p>
+        </div>
+        <div class="services-grid">
+            <div class="service-card animate-on-scroll">
+                <div class="service-icon">📐</div>
+                <h3>تصميم معماري وهندسي</h3>
+                <p>تصميمات عصرية تناسب ذوقك ومساحتك. رسومات هندسية دقيقة و3D لتتخيل مشروعك قبل التنفيذ.</p>
+            </div>
+            <div class="service-card animate-on-scroll">
+                <div class="service-icon">🏗️</div>
+                <h3>تنفيذ ومقاولات عامة</h3>
+                <p>من الطوب الأحمر لحد التشطيب النهائي. فريق متخصص بيشتغل بمعايير هندسية دقيقة على أرض الواقع.</p>
+            </div>
+            <div class="service-card animate-on-scroll">
+                <div class="service-icon">✨</div>
+                <h3>تشطيبات فاخرة</h3>
+                <p>رخام فخم، جبس بورد مودرن، دهانات عالمية. تشطيب كامل بيحوّل شقتك لحاجة تانية خالص.</p>
+            </div>
+            <div class="service-card animate-on-scroll">
+                <div class="service-icon">🎨</div>
+                <h3>ديكورات داخلية</h3>
+                <p>تصميم ديكور داخلي يجمع بين الأناقة والعملية. أسقف معلقة، إضاءة مخفية، وتفاصيل فاخرة.</p>
+            </div>
+            <div class="service-card animate-on-scroll">
+                <div class="service-icon">👷</div>
+                <h3>إشراف هندسي</h3>
+                <p>متابعة يومية لضمان تنفيذ كل تفصيلة بدقة. التزام كامل بالجدول الزمني وجودة الخامات.</p>
+            </div>
+            <div class="service-card animate-on-scroll">
+                <div class="service-icon">💰</div>
+                <h3>تشطيب بالتقسيط</h3>
+                <p>أنظمة سداد مريحة تناسب ميزانيتك. خصم %20 لأول 100 متصل. ابدأ مشروعك دلوقتي!</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ========== WHY US ========== -->
+<section id="why-us">
+    <div class="container">
+        <div class="section-header animate-on-scroll">
+            <span class="section-tag">ليه Golden Touch؟</span>
+            <h2 class="section-title">مش أي تشطيب... ده شغل بيتشاف ويتعاش</h2>
+            <p class="section-desc">دي مش لقطات تصميم — دي شغل حقيقي قبل وبعد من التنفيذ على أرض الواقع</p>
+        </div>
+        <div class="features-grid">
+            <div class="feature animate-on-scroll">
+                <div class="feature-icon">✅</div>
+                <h3>جودة تنفيذ مضمونة</h3>
+                <p>خامات فاخرة وتنفيذ بمعايير هندسية دقيقة. الشغل بيتكلم عن نفسه.</p>
+            </div>
+            <div class="feature animate-on-scroll">
+                <div class="feature-icon">📅</div>
+                <h3>التزام بالمواعيد</h3>
+                <p>جدول زمني واضح من اليوم الأول. بنسلّم في المعاد المتفق عليه.</p>
+            </div>
+            <div class="feature animate-on-scroll">
+                <div class="feature-icon">🔍</div>
+                <h3>معاينة مجانية %100</h3>
+                <p>تعال شوف بنفسك، قيّم، وخد قرارك براحتك. المعاينة على حسابنا.</p>
+            </div>
+            <div class="feature animate-on-scroll">
+                <div class="feature-icon">💳</div>
+                <h3>تقسيط مريح</h3>
+                <p>خطط سداد مرنة تناسب كل الميزانيات. شطّب دلوقتي وادفع براحتك.</p>
+            </div>
+            <div class="feature animate-on-scroll">
+                <div class="feature-icon">📞</div>
+                <h3>تواصل مستمر</h3>
+                <p>فريق متابعة يرد عليك في أي وقت. مشروعك مسؤوليتنا من أول يوم.</p>
+            </div>
+            <div class="feature animate-on-scroll">
+                <div class="feature-icon">🏆</div>
+                <h3>سعر مش هتلاقيه تاني</h3>
+                <p>أسعار تنافسية مع أعلى جودة. العرض لفترة محدودة — كلمنا دلوقتي!</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ========== GALLERY (Before/After) ========== -->
+<section class="gallery" id="gallery">
+    <div class="container">
+        <div class="section-header animate-on-scroll">
+            <span class="section-tag">أعمالنا</span>
+            <h2 class="section-title">تابع الصفحة وشوف الفرق في كل مشروع</h2>
+            <p class="section-desc">قبل ما تشطب... شوف الفرق بنفسك. صورة واحدة... حكايتين.</p>
+        </div>
+        <div class="gallery-grid">
+            <div class="gallery-item animate-on-scroll">
+                <div class="gallery-half before">
+                    <span class="gallery-label before-label">قبل</span>
+                    <div class="gallery-placeholder">🧱</div>
+                    <div class="gallery-text">طوب أحمر خام</div>
+                </div>
+                <div class="gallery-divider"></div>
+                <div class="gallery-half after">
+                    <span class="gallery-label after-label">بعد</span>
+                    <div class="gallery-placeholder">🏠</div>
+                    <div class="gallery-text">تشطيب فاخر كامل</div>
+                </div>
+            </div>
+            <div class="gallery-item animate-on-scroll">
+                <div class="gallery-half before">
+                    <span class="gallery-label before-label">قبل</span>
+                    <div class="gallery-placeholder">🪨</div>
+                    <div class="gallery-text">أرضيات خرسانية</div>
+                </div>
+                <div class="gallery-divider"></div>
+                <div class="gallery-half after">
+                    <span class="gallery-label after-label">بعد</span>
+                    <div class="gallery-placeholder">💎</div>
+                    <div class="gallery-text">رخام وبورسلين فاخر</div>
+                </div>
+            </div>
+            <div class="gallery-item animate-on-scroll">
+                <div class="gallery-half before">
+                    <span class="gallery-label before-label">قبل</span>
+                    <div class="gallery-placeholder">💡</div>
+                    <div class="gallery-text">سقف عادي</div>
+                </div>
+                <div class="gallery-divider"></div>
+                <div class="gallery-half after">
+                    <span class="gallery-label after-label">بعد</span>
+                    <div class="gallery-placeholder">🌟</div>
+                    <div class="gallery-text">جبس بورد مع إضاءة مخفية</div>
+                </div>
+            </div>
+        </div>
+        <div style="text-align: center; margin-top: 2.5rem;" class="animate-on-scroll">
+            <a href="https://www.facebook.com/GoldenTouch110/" target="_blank" class="btn-secondary">
+                شوف كل أعمالنا على فيسبوك
+                <span>📸</span>
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- ========== OFFER BANNER ========== -->
+<section class="offer-banner">
+    <h2>❌ لسه هتدفع كاش كله؟ استنى... مع Golden Touch</h2>
+    <p>تشطيبك بالتقسيط 🔥 معاينة مجانية %100 🔥 خصم %20 لأول 100 متصل</p>
+    <a href="#booking" class="btn-dark">
+        احجز دلوقتي قبل ما الخصم يخلص
+        <span>🔥</span>
+    </a>
+</section>
+
+<!-- ========== BOOKING FORM ========== -->
+<section class="booking" id="booking">
+    <div class="container">
+        <div class="booking-wrapper">
+            <div class="booking-info animate-on-scroll">
+                <h2>ابدأ مشروعك <span class="gold">صح</span> من هنا</h2>
+                <p>
+                    لو ناوي تبني أو تطور مشروعك... القرار الصح يبدأ من هنا.
+                    احجز استشارة مجانية دلوقتي مع فريقنا الهندسي وخلينا نحوّل رؤيتك لواقع.
+                </p>
+                <ul class="booking-perks">
+                    <li>
+                        <span class="check">✓</span>
+                        معاينة مجانية %100 — بدون أي التزام
+                    </li>
+                    <li>
+                        <span class="check">✓</span>
+                        تقدير تكلفة شامل خلال 48 ساعة
+                    </li>
+                    <li>
+                        <span class="check">✓</span>
+                        خطط تقسيط مرنة تناسبك
+                    </li>
+                    <li>
+                        <span class="check">✓</span>
+                        فريق هندسي متخصص يزورك في الموقع
+                    </li>
+                    <li>
+                        <span class="check">✓</span>
+                        التزام كامل بالمواعيد وجودة الخامات
+                    </li>
+                </ul>
+            </div>
+            <div class="booking-form-card animate-on-scroll">
+                <h3>📋 احجز استشارتك المجانية</h3>
+                <p class="form-sub">املأ البيانات وهنتواصل معاك في أقرب وقت</p>
+                <form id="bookingForm" onsubmit="handleSubmit(event)">
+                    <div class="form-group">
+                        <label>الاسم بالكامل *</label>
+                        <input type="text" name="name" placeholder="مثال: أحمد محمد" required>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>رقم الموبايل *</label>
+                            <input type="tel" name="phone" placeholder="01xxxxxxxxx" required dir="ltr">
+                        </div>
+                        <div class="form-group">
+                            <label>المنطقة</label>
+                            <input type="text" name="area" placeholder="مثال: إمبابة، الجيزة">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>نوع الخدمة *</label>
+                        <select name="service" required>
+                            <option value="" disabled selected>اختار الخدمة المطلوبة</option>
+                            <option value="تشطيب كامل">تشطيب كامل</option>
+                            <option value="تشطيب جزئي">تشطيب جزئي</option>
+                            <option value="تصميم داخلي">تصميم داخلي وديكور</option>
+                            <option value="مقاولات عامة">مقاولات عامة وبناء</option>
+                            <option value="إشراف هندسي">إشراف هندسي فقط</option>
+                            <option value="جبس بورد">جبس بورد وأسقف معلقة</option>
+                            <option value="رخام وبلاط">رخام وبلاط</option>
+                            <option value="أخرى">أخرى</option>
+                        </select>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>مساحة العقار (تقريبية)</label>
+                            <input type="text" name="size" placeholder="مثال: 120 متر">
+                        </div>
+                        <div class="form-group">
+                            <label>الميزانية المتوقعة</label>
+                            <select name="budget">
+                                <option value="" disabled selected>اختار</option>
+                                <option value="أقل من 100,000">أقل من 100,000 ج.م</option>
+                                <option value="100,000 - 250,000">100,000 - 250,000 ج.م</option>
+                                <option value="250,000 - 500,000">250,000 - 500,000 ج.م</option>
+                                <option value="أكثر من 500,000">أكثر من 500,000 ج.م</option>
+                                <option value="محتاج تقدير">محتاج تقدير تكلفة</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>تفاصيل إضافية</label>
+                        <textarea name="details" placeholder="اكتب أي تفاصيل عن مشروعك... (اختياري)"></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">
+                        احجز معاينتك المجانية دلوقتي
+                        <span>🔥</span>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ========== TESTIMONIALS ========== -->
+<section id="reviews">
+    <div class="container">
+        <div class="section-header animate-on-scroll">
+            <span class="section-tag">آراء عملائنا</span>
+            <h2 class="section-title">لما التشطيب يبقى فن... النتيجة بتتكلم لوحدها</h2>
+        </div>
+        <div class="testimonials-grid">
+            <div class="testimonial-card animate-on-scroll">
+                <div class="testimonial-stars">★★★★★</div>
+                <p>"شغل حقيقي على أرض الواقع مش كلام وخلاص. التزام بالمواعيد وجودة خامات ممتازة. بنصح أي حد يتعامل معاهم."</p>
+                <div class="testimonial-author">
+                    <div class="testimonial-avatar">أ</div>
+                    <div>
+                        <div class="testimonial-name">أحمد سعيد</div>
+                        <div class="testimonial-loc">إمبابة، الجيزة</div>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card animate-on-scroll">
+                <div class="testimonial-stars">★★★★★</div>
+                <p>"من أحسن القرارات اللي خدتها إني اتعاملت مع Golden Touch. شقتي اتحولت 180 درجة. الديكور والتشطيب فوق الممتاز."</p>
+                <div class="testimonial-author">
+                    <div class="testimonial-avatar">م</div>
+                    <div>
+                        <div class="testimonial-name">محمد عبدالله</div>
+                        <div class="testimonial-loc">6 أكتوبر</div>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card animate-on-scroll">
+                <div class="testimonial-stars">★★★★★</div>
+                <p>"التقسيط ريّحني جداً والشغل طلع أحلى من المتوقع. فريق محترم ومتابعة مستمرة. شكراً Golden Touch!"</p>
+                <div class="testimonial-author">
+                    <div class="testimonial-avatar">س</div>
+                    <div>
+                        <div class="testimonial-name">سارة حسن</div>
+                        <div class="testimonial-loc">المهندسين</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ========== CONTACT ========== -->
+<section class="contact" id="contact">
+    <div class="container">
+        <div class="section-header animate-on-scroll">
+            <span class="section-tag">تواصل معنا</span>
+            <h2 class="section-title">كلمنا دلوقتي وخد الخطوة الصح</h2>
+        </div>
+        <div class="contact-grid">
+            <div class="contact-item animate-on-scroll">
+                <a href="tel:+201034959313">
+                    <div class="contact-icon">📞</div>
+                    <h3>اتصل بينا</h3>
+                    <p dir="ltr">+20 10 3495 9313</p>
+                </a>
+            </div>
+            <div class="contact-item animate-on-scroll">
+                <a href="https://wa.me/201034959313?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%20%D8%A7%D9%84%D8%AA%D8%B4%D8%B7%D9%8A%D8%A8" target="_blank">
+                    <div class="contact-icon">💬</div>
+                    <h3>واتساب</h3>
+                    <p>راسلنا في أي وقت</p>
+                </a>
+            </div>
+            <div class="contact-item animate-on-scroll">
+                <a href="mailto:joe.golden.touch.2025@gmail.com">
+                    <div class="contact-icon">📧</div>
+                    <h3>إيميل</h3>
+                    <p dir="ltr">joe.golden.touch.2025@gmail.com</p>
+                </a>
+            </div>
+            <div class="contact-item animate-on-scroll">
+                <a href="https://www.facebook.com/GoldenTouch110/" target="_blank">
+                    <div class="contact-icon">📘</div>
+                    <h3>فيسبوك</h3>
+                    <p>تابعنا وشوف أعمالنا</p>
+                </a>
+            </div>
+        </div>
+
+        <!-- Map -->
+        <div class="animate-on-scroll" style="border-radius: 16px; overflow: hidden; border: 1px solid var(--dark-border);">
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d13811.5!2d31.2!3d30.075!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14584117!2sImbaba!5e0!3m2!1sen!2seg!4v1"
+                width="100%"
+                height="300"
+                style="border:0; filter: invert(90%) hue-rotate(180deg);"
+                allowfullscreen=""
+                loading="lazy"
+                title="موقعنا — إمبابة، الجيزة">
+            </iframe>
+        </div>
+    </div>
+</section>
+
+<!-- ========== FOOTER ========== -->
+<footer class="footer">
+    <p>© 2025 <span class="gold">Golden Touch</span> — Finishing & Decorations. جميع الحقوق محفوظة.</p>
+    <p style="margin-top: 0.5rem;">شارع إبراهيم الكيلاني، إمبابة، محافظة الجيزة، مصر</p>
+</footer>
+
+<!-- ========== FLOATING WHATSAPP ========== -->
+<div class="whatsapp-float">
+    <div class="whatsapp-tooltip">محتاج مساعدة؟ كلمنا!</div>
+    <a href="https://wa.me/201034959313?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%20%D8%A7%D9%84%D8%AA%D8%B4%D8%B7%D9%8A%D8%A8" target="_blank" class="whatsapp-btn" aria-label="تواصل معنا على واتساب">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    </a>
+</div>
+
+<!-- ========== SUCCESS MODAL ========== -->
+<div class="modal-overlay" id="successModal">
+    <div class="modal">
+        <div class="modal-icon">✅</div>
+        <h3>تم الحجز بنجاح!</h3>
+        <p>شكراً ليك! فريقنا هيتواصل معاك خلال 24 ساعة لتأكيد موعد المعاينة المجانية.</p>
+        <a href="https://wa.me/201034959313?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A8%D8%B9%D8%AA%20%D8%B7%D9%84%D8%A8%20%D8%AD%D8%AC%D8%B2%20%D9%85%D8%B9%D8%A7%D9%8A%D9%86%D8%A9%20%D9%85%D9%86%20%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9" target="_blank" class="btn-primary" onclick="closeModal()">
+            أو كلمنا واتساب للرد الأسرع
+            <span>💬</span>
+        </a>
+    </div>
+</div>
+
+<script>
+    // Navbar scroll effect
+    window.addEventListener('scroll', () => {
+        document.getElementById('navbar').classList.toggle('scrolled', window.scrollY > 50);
+    });
+
+    // Mobile menu
+    function toggleMenu() {
+        document.getElementById('mobileMenu').classList.toggle('active');
+    }
+
+    // Scroll animations
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('visible');
+            }
+        });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll('.animate-on-scroll').forEach(el => observer.observe(el));
+
+    // Form submission — sends to WhatsApp with all details
+    function handleSubmit(e) {
+        e.preventDefault();
+        const form = e.target;
+        const data = new FormData(form);
+
+        let message = `السلام عليكم، أنا ${data.get('name')}%0A`;
+        message += `محتاج: ${data.get('service')}%0A`;
+        if (data.get('phone')) message += `رقمي: ${data.get('phone')}%0A`;
+        if (data.get('area')) message += `المنطقة: ${data.get('area')}%0A`;
+        if (data.get('size')) message += `المساحة: ${data.get('size')}%0A`;
+        if (data.get('budget')) message += `الميزانية: ${data.get('budget')}%0A`;
+        if (data.get('details')) message += `تفاصيل: ${data.get('details')}%0A`;
+        message += `%0Aمن موقع Golden Touch`;
+
+        // Show success modal
+        document.getElementById('successModal').classList.add('active');
+
+        // Open WhatsApp with pre-filled message
+        setTimeout(() => {
+            window.open(`https://wa.me/201034959313?text=${message}`, '_blank');
+        }, 1500);
+
+        form.reset();
+    }
+
+    function closeModal() {
+        document.getElementById('successModal').classList.remove('active');
+    }
+
+    // Close modal on overlay click
+    document.getElementById('successModal').addEventListener('click', (e) => {
+        if (e.target === e.currentTarget) closeModal();
+    });
+
+    // Smooth scroll for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function(e) {
+            e.preventDefault();
+            const target = document.querySelector(this.getAttribute('href'));
+            if (target) {
+                target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
+        });
+    });
+</script>
+
+</body>
+</html>
